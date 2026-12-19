@@ -1,10 +1,10 @@
-# Hi, I'm Ethan 👋
+# Hi, I'm Ethan
 
 Information Science grad (UMD) doing freelance web development. I like building things that are actually useful to someone specific — usually me first.
 
 ---
 
-### 🔭 What I've been building
+### What I've been building
 
 **[Tidemark](https://ettran777.github.io/aquariumTool/)** — an aquarium planning and tracking tool, built because nothing else tracks a tank from the moment it's still just an idea, not only after there's water in it. Free, no account, fully local-first (everything lives in your browser, nothing on a server). Guided stocking questionnaires, a build checklist with real dependency gating, a compatibility page that computes tank-wide water-parameter targets and predation risk from researched data instead of a fabricated species database, and an AI-import pipeline so an assistant can generate a starter tank plan from a rough idea.
 *React · TypeScript · Vite · Tailwind*
@@ -16,7 +16,7 @@ Information Science grad (UMD) doing freelance web development. I like building 
 
 ---
 
-### 🎓 Coursework
+### Coursework
 
 **[UMD Campus Pantry](https://ettran777.github.io/UMDCampusPantry/)** — built for a User-Centered Design course, and the deliverable is really the process, not just the site: conducted research with real users, analyzed the findings, formed a consensus on what to prioritize, then redesigned based on that data rather than assumption.
 
@@ -24,7 +24,7 @@ A handful of other repos from my Information Science coursework at UMD are also 
 
 ---
 
-### 🧰 Currently working with
+### Currently working with
 
 `Java` · `JavaScript` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `HTML` · `CSS`
 
